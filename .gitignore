@@ -1,0 +1,11 @@
+build/
+Debug/
+out/
+*.o
+*.elf
+*.hex
+*.map
+*.exe
+*.a
+*.so
+*.pdsbak
